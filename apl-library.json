@@ -1,20 +1,20 @@
 {
-  "name": "pyscrypt",
-  "package": "pyscrypt",
-  "version": "1.0.0",
-  "title": "مكتبة pyscrypt — مكتبة pyscrypt للغة APL للغة APL",
-  "description": "مكتبة pyscrypt للغة APL. كلمات عربية للغة APL تلف حزمة pyscrypt.",
-  "entry": "pyscrypt_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyscrypt"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyscrypt"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyscrypt"
+ "name": "pyscrypt",
+ "package": "pyscrypt",
+ "version": "1.0.0",
+ "title": "مكتبة pyscrypt للغة APL",
+ "description": "مكتبة pyscrypt للغة APL. كلمات عربية للغة APL تلف حزمة pyscrypt.",
+ "entry": "pyscrypt_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyscrypt"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyscrypt"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyscrypt"
 }
